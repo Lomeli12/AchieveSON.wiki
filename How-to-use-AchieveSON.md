@@ -19,7 +19,7 @@ Just fill in the _pageTitle_ field for now, we'll fill in the rest as we go on.
 
 Achievements are also quite as easy to make. They require 4 string fields (_name_, _conditionType_, _params_, _itemIcon_) and 2 integer fields (_xPos_, _yPos_). If you want your achievement to require a previous achievement, you can also use the string field _parentAchievement_.
 
-| Field Name 	    | Type  	| Use  	|
+| Field Name 	    | Type  	| Description |
 |---	            |---	|---    |
 | id    	    | String  	| The achievement's id. This will be used for localization and when setting this achievement as the parent of another achievement. |
 | conditionType     | String  	| The condition type that will unlock the achievement. Some types are specific while others have subtypes. * |
@@ -29,3 +29,27 @@ Achievements are also quite as easy to make. They require 4 string fields (_name
 | yPos  	    | Integer  	| The y position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
 | parentAchievement | String    | _(Optional)_ The id of the achievement that needs to be unlocked before the achievement can be unlocked. **An achievement with a parent must be placed AFTER it's parent. Otherwise it won't register it's parent.** |
 * For more info on how to fill these in, see _[Conditions and Parameters](https://github.com/Lomeli12/AchieveSON/wiki/Conditions-and-Parameters)_.
+
+Example of basic achievements
+
+```json
+"achievements": [
+  {
+    "id": "breakBlock",
+    "conditionType": "block",
+    "params": "break minecraft:grass meta=32767",
+    "itemIcon": "minecraft:grass",
+    "xPos": 0,
+    "yPos": 0
+  },
+  {
+    "id": "pickUpItem",
+    "conditionType": "pickupitem",
+    "params": "minecraft:dirt count=10",
+    "itemIcon": "minecraft:dirt",
+    "xPos": 2,
+    "yPos": 0,
+    "parentAchievement": "breakBlock"
+  }
+]
+```
