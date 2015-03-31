@@ -28,4 +28,4 @@ Achievements are also quite as easy to make. They require 4 string fields (_name
 | xPos  	    | Integer  	| The x position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
 | yPos  	    | Integer  	| The y position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
 | parentAchievement | String    | _(Optional)_ The id of the achievement that needs to be unlocked before the achievement can be unlocked. **An achievement with a parent must be placed AFTER it's parent. Otherwise it won't register it's parent.** |
-* For more info on how to fill these in, see _Conditions and Parameters_.
+* For more info on how to fill these in, see _[Conditions and Parameters](https://github.com/Lomeli12/AchieveSON/wiki/Conditions-and-Parameters)_.
