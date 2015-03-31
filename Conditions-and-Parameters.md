@@ -19,7 +19,7 @@ This type does nothing by itself. You must specify a subtype in the _params_ fie
 Fires when a player breaks a block
 
 | Parameter | break \<block> | 
-|---        |---            |
+|---        |---             |
 
 Example: Break 3 dirt
 
@@ -64,7 +64,7 @@ Example: Craft 2 chests
 ## Pick up item
 
 | Condition Type ID | pickupitem |
-|---                |---    |
+|---                |---         |
 
 Fires when a player picks up an item
 
@@ -74,3 +74,71 @@ Fires when a player picks up an item
 Example: Pick up oak log
 
 `minecraft:log`
+
+## Use item
+
+| Condition Type ID | useitem |
+|---                |---      |
+
+Fires when a player uses an item (Right-clicks with item in hand)
+
+Example: Use an Ender Pearl
+
+`minecraft:ender_pearl`
+
+## Kill Entity
+
+| Condition Type ID | killentity |
+|---                |---         |
+
+Fires when a player kills an entity.
+
+| Parameter | \<entity Class>   | 
+|---        |---                |
+
+Example: Kill 4 creepers
+
+`net.minecraft.entity.monster.EntityCreeper count=4`
+
+## Open GUI
+
+| Condition Type ID | opengui |
+|---                |---      |
+
+Fires when a player opens a gui.
+
+| Parameter | \<gui Class>   | 
+|---        |---             |
+
+Example: Open the furnace gui
+
+`net.minecraft.client.gui.inventory.GuiFurnace`
+
+## Player
+
+| Condition Type ID | player |
+|---                |---    |
+
+This type does nothing by itself. You must specify a subtype in the _params_ field.
+
+### Experience Level (Subtype)
+
+Fires when a player reaches a level
+
+| Parameter | xplevel \<level> | 
+|---        |---               |
+
+Example: Get 50 levels
+
+`xplevel 50`
+
+### Position (Subtype)
+
+Fires when a player reaches a specific coordinate.
+
+| Parameter | pos \<xpos> \<ypos> \<zpos> | 
+|---        |---                          |
+
+Example: Get to coordinate (0, 4, 20)
+
+`pos 0 4 20`
