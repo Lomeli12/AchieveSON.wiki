@@ -56,4 +56,12 @@ Example of basic achievements
 
 ## Localization
 
-Localizations are fairly basic. Each region's language has its own _.lang_file that follows the IETF language code for its file, just replacing the "-" with "   _". So, for say American English, your file will be called _en_US.lang_
+Localizations are fairly basic. Each region's language has its own _.lang_file that follows the IETF language code for its file, just replacing the "-" with "__". So, for say American English, your file will be called _en_US.lang_, where as United Kingdom English is _en_UK.lang_.
+
+Each localization for an achievement follows a format that should be familiar if you ever dealt with Minecraft localization.
+
+```
+# pageID = pageTitle with all spaces replaced with "-"s
+achievement.<pageID>.<achievementID>=Localized Name
+achievement.<pageID>.<achievementID>.desc=Localized Description
+```
