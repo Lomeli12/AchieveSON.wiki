@@ -14,7 +14,7 @@
 
 This type does nothing by itself. You must specify a subtype in the _params_ field.
 
-### Break
+### Break (Subtype)
 
 Fires when a player breaks a block
 
@@ -25,4 +25,52 @@ Example: Break 3 dirt
 
 `break minecraft:dirt count=3`
 
-### Place
+### Place (Subtype)
+
+Fires when a player places a block
+
+| Parameter | place \<block> | 
+|---        |---            |
+
+Example: Place a stone block
+
+`place minecraft:stone`
+
+### Interact (Subtype)
+
+Fires when a player interacts with a block (Right-clicks it)
+
+| Parameter | interact \<block> | 
+|---        |---                |
+
+Example: Flip a lever 4 times
+
+`interact minecraft:lever meta=32767 count=4`
+
+## Craft
+
+| Condition Type ID | craft |
+|---                |---    |
+
+Fires when a player crafts an item
+
+| Parameter | \<item or block>  | 
+|---        |---                |
+
+Example: Craft 2 chests
+
+`minecraft:chest count=2`
+
+## Pick up item
+
+| Condition Type ID | pickupitem |
+|---                |---    |
+
+Fires when a player picks up an item
+
+| Parameter | \<item or block>  | 
+|---        |---                |
+
+Example: Pick up oak log
+
+`minecraft:log`
