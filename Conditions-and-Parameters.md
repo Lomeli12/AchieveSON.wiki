@@ -1,5 +1,5 @@
 # Generic Arguments
-| Parameter            | Description |
+| Argument             | Description |
 |---                   |---          |
 | \<modid>:\<itemName> | Get's the item corresponding to a mod. Example: To get dirt you'd use _minecraft:dirt_. To get Equivalent Exchange 3's Inert Stone, you'd use _EE3:stoneInert_. |
 | meta=#               | Sets the metadata for items\blocks. Goes right after the item declaration and right before setting the count for the items. Example: To get **Spruce Wood Planks**, you'd use _minecraft:planks meta=1_. Setting meta to 32767 will ignore metadata values for items. |
