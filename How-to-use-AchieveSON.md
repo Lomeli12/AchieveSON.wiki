@@ -53,3 +53,7 @@ Example of basic achievements
   }
 ]
 ```
+
+## Localization
+
+Localizations are fairly basic. Each region's language has its own _.lang_file that follows the IETF language code for its file, just replacing the "-" with "   _". So, for say American English, your file will be called _en_US.lang_
