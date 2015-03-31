@@ -1,6 +1,6 @@
 This will be a quick overview on how to make achievements using AchieveSON. We'll focus on 3 things, making the basic skeleton, filling the skeleton with achievements, and adding localizations.
 
-## How to make the basic achievement JSON.
+## How to make the basic achievement JSON
 
 The achievement JSON, file only really needs 3 fields: a string field called _pageTitle_, another string field called _langZip_, and an array called _achievements_.
 
@@ -68,3 +68,31 @@ achievement.<pageID>.<achievementID>.desc=Localized Description
 The Localized Name is the name that displays when the player unlocks the achievement and when the player hovers over the achievement in the achievement GUI. The Localized Description is description that displays when the player hovers over the achievement in the achievement GUI (if the achievement can/has been unlocked).
 
 Once you've compiled all your localizations, just zip them all up into a zip file with no subfolders. In the JSON  file, fill in the _langZip_ field with the name of the zip file (.zip optional). Then keep the localization zip in the achievements folder alongside the achievement JSON file.
+
+## Final code from tutorial
+
+```json
+{
+  "pageTitle": "Example Achievements",
+  "langZip": "exampleLang",
+  "achievements": [
+    {
+      "id": "breakBlock",
+      "conditionType": "block",
+      "params": "break minecraft:grass meta=32767",
+      "itemIcon": "minecraft:grass",
+      "xPos": 0,
+      "yPos": 0
+    },
+    {
+      "id": "pickUpItem",
+      "conditionType": "pickupitem",
+      "params": "minecraft:dirt count=10",
+      "itemIcon": "minecraft:dirt",
+      "xPos": 2,
+      "yPos": 0,
+      "parentAchievement": "breakBlock"
+    }
+  ]
+}
+```
