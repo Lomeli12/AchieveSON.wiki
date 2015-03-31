@@ -2,7 +2,7 @@ This will be a quick overview on how to make achievements using AchieveSON. We'l
 
 ## How to make the basic achievement JSON.
 
-The achievement json file only really needs 3 fields: a string field called _pageTitle_, another string field called _langZip_, and an array called _achievements_.
+The achievement JSON, file only really needs 3 fields: a string field called _pageTitle_, another string field called _langZip_, and an array called _achievements_.
 
 ```json
 {
@@ -65,3 +65,6 @@ Each localization for an achievement follows a format that should be familiar if
 achievement.<pageID>.<achievementID>=Localized Name
 achievement.<pageID>.<achievementID>.desc=Localized Description
 ```
+The Localized Name is the name that displays when the player unlocks the achievement and when the player hovers over the achievement in the achievement GUI. The Localized Description is description that displays when the player hovers over the achievement in the achievement GUI (if the achievement can/has been unlocked).
+
+Once you've compiled all your localizations, just zip them all up into a zip file with no subfolders. In the JSON  file, fill in the _langZip_ field with the name of the zip file (.zip optional). Then keep the localization zip in the achievements folder alongside the achievement JSON file.
