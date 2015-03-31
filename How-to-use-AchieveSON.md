@@ -24,7 +24,8 @@ Achievements are also quite as easy to make. They require 4 string fields (_name
 | id    	    | String  	| The achievement's id. This will be used for localization and when setting this achievement as the parent of another achievement. |
 | conditionType     | String  	| The condition type that will unlock the achievement. Some types are specific while others have subtypes. * |
 | params  	    | String  	| Parameters used by the condition type for unlocking the achievement. Most types require parameters of some type, such as what type of item will trigger an achievement, etc. * |
-| itemIcon  	    | String  	| The item that will display for the achievement in the achievement GUI and the achievement notification. |
+| itemIcon  	    | String  	| The item that will display for the achievement in the achievement GUI and the achievement notification. * |
 | xPos  	    | Integer  	| The x position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
 | yPos  	    | Integer  	| The y position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
 | parentAchievement | String    | _(Optional)_ The id of the achievement that needs to be unlocked before the achievement can be unlocked. **An achievement with a parent must be placed AFTER it's parent. Otherwise it won't register it's parent.** |
+* For more info on how to fill these in, see _Conditions and Parameters_.
