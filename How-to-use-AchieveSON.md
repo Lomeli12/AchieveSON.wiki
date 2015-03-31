@@ -4,10 +4,27 @@ This will be a quick overview on how to make achievements using AchieveSON. We'l
 
 The achievement json file only really needs 3 fields: a string field called _pageTitle_, another string field called _langZip_, and an array called _achievements_.
 
-`{
-    "pageTitle": "Example Achievements",
-    "langZip": "exampleLang",
-    "achievements": [
-    ]
+```json
+{
+  "pageTitle": "Example Achievements",
+  "langZip": "exampleLang",
+  "achievements": [
+  ]
 }
-`
+```
+
+Just fill in the _pageTitle_ field for now, we'll fill in the rest as we go on.
+
+## Writing an achievement
+
+Achievements are also quite as easy to make. They require 4 string fields (_name_, _conditionType_, _params_, _itemIcon_) and 2 integer fields (_xPos_, _yPos_). If you want your achievement to require a previous achievement, you can also use the string field _parentAchievement_.
+
+| Field Name 	    | Type  	| Use  	|
+|---	            |---	|---    |
+| id    	    | String  	| The achievement's id. This will be used for localization and when setting this achievement as the parent of another achievement. |
+| conditionType     | String  	| The condition type that will unlock the achievement. Some types are specific while others have subtypes. * |
+| params  	    | String  	| Parameters used by the condition type for unlocking the achievement. Most types require parameters of some type, such as what type of item will trigger an achievement, etc. * |
+| itemIcon  	    | String  	| The item that will display for the achievement in the achievement GUI and the achievement notification. |
+| xPos  	    | Integer  	| The x position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
+| yPos  	    | Integer  	| The y position in the achievement GUI where the achievement icon will be rendered. Achievement pages start at (0, 0) and typically achievements are have a distance of 2 between them. |
+| parentAchievement | String    | _(Optional)_ The id of the achievement that needs to be unlocked before the achievement can be unlocked. **An achievement with a parent must be placed AFTER it's parent. Otherwise it won't register it's parent.** |
